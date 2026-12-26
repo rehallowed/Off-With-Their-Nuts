@@ -32,11 +32,12 @@ Seems to work in multiplayer. I built it with multiplayer in mind and tested it 
 
 Tested on the Deep North Update and confirmed compatible.
 
-Mod version: `v1.0.0`
+Mod version: `v1.0.2`
 
 Target versions:
 - Valheim `1.0.21`
 - BepInEx `5.4.23.5`
+- HarmonyX `2.9.0`/`2.16.1`
 - Jötunn `2.30.2`
 
 I tested the mod on Windows and on macOS with a custom Apple Silicon (ARM64) build of BepInEx.
@@ -54,7 +55,7 @@ Extract the archive and move the "OffWithTheirNuts" folder into your plugins fol
 
 In multiplayer, the server and every player need the same version of the mod.
 
-[Download version 1.0.0](https://github.com/rehallowed/Off-With-Their-Nuts/releases/download/v1.0.0/OffWithTheirNuts_v1.0.0.zip)
+[Download version 1.0.2](https://github.com/rehallowed/Off-With-Their-Nuts/releases/download/v1.0.2/OffWithTheirNuts_v1.0.2.zip)
 
 The mod requires BepInEx and Jötunn. Valheim Configuration Manager is optional.
 
@@ -97,11 +98,12 @@ The mod requires BepInEx and Jötunn. Valheim Configuration Manager is optional.
 
 Проверен и совместим с Deep North Update.
 
-Версия мода: `v1.0.0`
+Версия мода: `v1.0.2`
 
 Целевые версии:
  - Valheim `1.0.21`
  - BepInEx `5.4.23.5`
+ - HarmonyX `2.9.0`/`2.16.1`
  - Jötunn `2.30.2`
 
 Мод проверял на macOS с кастомной сборкой BepInEx под Apple Silicon (ARM64), а также на Windows.
@@ -118,7 +120,7 @@ The mod requires BepInEx and Jötunn. Valheim Configuration Manager is optional.
 
 Для многопользовательской игры надо ставить одну версию мода и на сервер, и каждому игроку.
 
-[Скачать версию 1.0.0](https://github.com/rehallowed/Off-With-Their-Nuts/releases/download/v1.0.0/OffWithTheirNuts_v1.0.0.zip)
+[Скачать версию 1.0.2](https://github.com/rehallowed/Off-With-Their-Nuts/releases/download/v1.0.2/OffWithTheirNuts_v1.0.2.zip)
 
 Для работы мода требуются BepInEx, Jötunn и опционально Valheim Configuration Manager.
 

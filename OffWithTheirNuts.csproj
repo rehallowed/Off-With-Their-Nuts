@@ -9,6 +9,7 @@
     <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
     <ValheimReferenceRoot Condition="'$(ValheimReferenceRoot)' == ''">$(MSBuildThisFileDirectory)../../tools/valheim-1.0.21-refs</ValheimReferenceRoot>
     <ValheimManagedDir>$(ValheimReferenceRoot)/valheim.app/Contents/Resources/Data/Managed</ValheimManagedDir>
+    <HarmonyReferencePath Condition="'$(HarmonyReferencePath)' == ''">$(MSBuildThisFileDirectory)../../tools/harmonyx-2.9.0/0Harmony.dll</HarmonyReferencePath>
   </PropertyGroup>
 
   <ItemGroup>
@@ -31,13 +32,15 @@
     <Reference Include="UnityEngine.PhysicsModule" HintPath="$(ValheimManagedDir)/UnityEngine.PhysicsModule.dll" />
     <Reference Include="Unity.InputSystem" HintPath="$(ValheimManagedDir)/Unity.InputSystem.dll" />
     <Reference Include="BepInEx" HintPath="$(ValheimReferenceRoot)/BepInEx/core/BepInEx.dll" />
-    <Reference Include="0Harmony" HintPath="$(ValheimReferenceRoot)/BepInEx/core/0Harmony.dll" />
+    <Reference Include="0Harmony" HintPath="$(HarmonyReferencePath)" />
     <Reference Include="Jotunn" HintPath="$(ValheimReferenceRoot)/BepInEx/plugins/ValheimModding-Jotunn/Jotunn.dll" />
   </ItemGroup>
 
   <Target Name="CheckValheimReferences" BeforeTargets="ResolveAssemblyReferences">
     <Error Condition="!Exists('$(ValheimManagedDir)/assembly_valheim.dll')"
            Text="Set ValheimReferenceRoot to a directory containing the Valheim and BepInEx reference assemblies." />
+    <Error Condition="!Exists('$(HarmonyReferencePath)')"
+           Text="Install the HarmonyX 2.9.0 reference under tools/ or set HarmonyReferencePath for a compatibility build." />
   </Target>
 
 </Project>

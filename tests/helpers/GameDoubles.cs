@@ -282,6 +282,8 @@ internal sealed class Player : Character {
     internal Character Hovered { get; set; }
 
     internal Character GetHoverCreature() => Hovered;
+
+    private bool TakeInput() => true;
 }
 
 internal sealed class Tameable : Character {

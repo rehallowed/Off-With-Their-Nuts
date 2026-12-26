@@ -39,12 +39,13 @@ namespace OffWithTheirNuts {
             harmony = new Harmony(PluginId);
             try {
                 uiLanguage = new GameUiLanguage();
+                BindSettings();
                 worldObjects = AccessTools.FieldRefAccess<ZDOMan, Dictionary<ZDOID, ZDO>>("m_objectsByID");
                 hotkey = new SterilizationHotkey(
                     restrictionsActive: () => RestrictionsActive,
-                    onTargetSelected: ToggleTarget
+                    onTargetSelected: ToggleTarget,
+                    logger: Logger
                 );
-                BindSettings();
                 uiLanguage.Changed += OnUiLanguageChanged;
                 var effects = new SterilizationEffects(
                     enabled: effectsSetting,

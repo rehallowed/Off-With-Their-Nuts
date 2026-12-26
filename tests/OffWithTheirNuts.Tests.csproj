@@ -9,6 +9,7 @@
 
   <ItemGroup>
     <Compile Include="../src/Constants.cs;../src/PlayerNotice.cs;../src/AnimalHoverText.cs;../src/AnimalSterilization.cs;../src/ZdoSterilityOperations.cs" />
+    <Compile Include="../src/SterilizationHotkey.cs" />
     <Compile Include="../src/localization/**/*.cs;../src/network/*.cs" />
     <Reference Include="assembly_valheim" HintPath="$(ValheimManagedDir)/assembly_valheim.dll" Aliases="valheim" />
     <Reference Include="assembly_utils" HintPath="$(ValheimManagedDir)/assembly_utils.dll" Aliases="valheim" />

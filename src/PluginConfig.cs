@@ -263,12 +263,12 @@ namespace OffWithTheirNuts {
         }
 
         private void OnShortcutChanged(object sender, EventArgs args) {
-            hotkey.Dispose();
+            hotkey?.Dispose();
             RefreshHotkey();
         }
 
         private void RefreshHotkey() {
-            hotkey.Refresh(shortcutSetting.Value);
+            hotkey?.Refresh(shortcutSetting.Value);
         }
     }
 

@@ -9,6 +9,7 @@ namespace OffWithTheirNuts.Tests {
                 LocalizationTests.CheckPluralForms,
                 LocalizationTests.CheckLanguageChanges,
                 LocalizationTests.CheckHoverText,
+                HotkeyTests.CheckRegistrationAndRecovery,
                 NetworkTests.CheckSettingsAndPermissions,
                 NetworkTests.CheckNoticePackets,
                 NetworkTests.CheckToggleRoutes,
