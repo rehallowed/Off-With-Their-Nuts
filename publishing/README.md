@@ -15,7 +15,7 @@ Seems to work in multiplayer. I built it with multiplayer in mind and tested it 
 
 ## Features
 
-- Aim at an animal and press `U` to sterilize it or undo sterilization. You can change the key or key combination inn confi file or through Valheim Configuration Manager.
+- Aim at an animal and press `U` to sterilize it or undo sterilization. You can change the key or key combination in the config file or through Valheim Configuration Manager.
 - A status line appears when you aim at a sterilized animal.
 - You can suspend all breeding restrictions in the mod settings. The mod remembers which animals were sterilized, and the restrictions take effect again when you re-enable it.
 - Admins can make sterilization irreversible. While this setting is enabled, you cannot undo sterilization for an individual animal.
@@ -65,7 +65,7 @@ Post bug reports and suggestions at my [Github Issues](https://github.com/rehall
 
 ## Функции
 
-- Стерилизация или её отмена делается нажатием клавиши `U` при наведении на животное. Клавишу или сочетание можно сменить в конфиге (доступен через Valheim Configuration Manager).
+- Стерилизация или её отмена делается нажатием клавиши `U` при наведении на животное. Клавишу или сочетание можно сменить в файле конфигурации или через Valheim Configuration Manager.
 - При наведении на животное, если оно стерилизовано, отображается соответствующий статус.
 - В настройках мода можно глобально отключить действие стерилизации. При этом статусы стерилизации животных сохраняются и продолжат действовать при включении.
 - Админы могут включить необратимость стерилизации. Пока эта настройка включена, отменить стерилизацию у отдельного животного нельзя.

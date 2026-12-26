@@ -16,7 +16,7 @@ Seems to work in multiplayer. I built it with multiplayer in mind and tested it 
 
 ## Features
 
-- Aim at an animal and press `U` to sterilize it or undo sterilization. You can change the key or key combination through Valheim Configuration Manager.
+- Aim at an animal and press `U` to sterilize it or undo sterilization. You can change the key or key combination in the config file or through Valheim Configuration Manager.
 - A status line appears when you aim at a sterilized animal.
 - You can suspend all breeding restrictions in the mod settings. The mod remembers which animals were sterilized, and the restrictions take effect again when you re-enable it.
 - Admins can make sterilization irreversible. While this setting is enabled, you cannot undo sterilization for an individual animal.
@@ -46,9 +46,9 @@ Post bug reports and suggestions in Issues.
 
 ## Installation
 
-Manual installation only for now.
+Install the mod from [Thunderstore](https://thunderstore.io/c/valheim/p/rehallowed/OffWithTheirNuts/) with Thunderstore Mod Manager.
 
-Extract the archive and move the "OffWithTheirNuts" folder into your plugins folder:
+For manual installation, extract the archive and move the "OffWithTheirNuts" folder into your plugins folder:
 
 - Windows: `C:\Program Files (x86)\Steam\steamapps\common\Valheim\BepInEx\plugins`
 - macOS: `~/Library/Application Support/Steam/steamapps/common/Valheim/BepInEx/plugins`
@@ -61,7 +61,7 @@ The mod requires BepInEx and Jötunn. Valheim Configuration Manager is optional.
 
 ## To do
 
-- Publish on Thunderstore and maybe on Nexus Mods.
+- Consider publishing on Nexus Mods.
 
 <br><br>
 
@@ -82,7 +82,7 @@ The mod requires BepInEx and Jötunn. Valheim Configuration Manager is optional.
 
 ## Функции
 
-- Стерилизация или её отмена делается нажатием клавиши `U` при наведении на животное. Клавишу или сочетание можно сменить в конфиге (доступен через Valheim Configuration Manager).
+- Стерилизация или её отмена делается нажатием клавиши `U` при наведении на животное. Клавишу или сочетание можно сменить в файле конфигурации или через Valheim Configuration Manager.
 - При наведении на животное, если оно стерилизовано, отображается соответствующий статус.
 - В настройках мода можно глобально отключить действие стерилизации. При этом статусы стерилизации животных сохраняются и продолжат действовать при включении.
 - Админы могут включить необратимость стерилизации. Пока эта настройка включена, отменить стерилизацию у отдельного животного нельзя.
@@ -112,9 +112,9 @@ The mod requires BepInEx and Jötunn. Valheim Configuration Manager is optional.
 
 ## Установка
 
-Пока что только ручками.
+Мод можно установить с [Thunderstore](https://thunderstore.io/c/valheim/p/rehallowed/OffWithTheirNuts/) через Thunderstore Mod Manager.
 
-Надо распаковать скачанный архив и перетащить папку "OffWithTheirNuts" в папку плагинов:
+Для ручной установки распакуй скачанный архив и перетащи папку "OffWithTheirNuts" в папку плагинов:
 - На Windows: `C:\Program Files (x86)\Steam\steamapps\common\Valheim\BepInEx\plugins`.
 - На macOS: `~/Library/Application Support/Steam/steamapps/common/Valheim/BepInEx/plugins`.
 
@@ -126,4 +126,4 @@ The mod requires BepInEx and Jötunn. Valheim Configuration Manager is optional.
 
 ## Туду
 
-- Залить на thunderstore и мб на nexus.
+- Подумать о публикации на Nexus Mods.
